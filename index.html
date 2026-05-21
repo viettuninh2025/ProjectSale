@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bậc Thầy Bán Hàng Dự Án Xây Dựng | Master B2B Sales</title>
+    <meta name="description"
+        content="Khóa học Sales B2B Xây Dựng thực chiến. Chốt hợp đồng dự án tỷ VNĐ bằng kỹ năng Consultative Selling.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A8A', // Navy Blue (Trầm, tin cậy, kỹ thuật)
+                        primaryLight: '#DBEAFE',
+                        accent: '#EA580C', // Orange 600 (Năng lượng, action)
+                        accentHover: '#C2410C', // Orange 700
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .hero-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Responsive video wrapper */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            /* 16:9 */
+            height: 0;
+            overflow: hidden;
+        }
+
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Custom Animations */
+        @keyframes shine {
+            100% {
+                left: 125%;
+            }
+        }
+        .animate-shine {
+            position: relative;
+        }
+        .animate-shine::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.3) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            transform: skewX(-25deg);
+        }
+        .group:hover .group-hover\:animate-shine::after {
+            animation: shine 0.8s ease-in-out;
+        }
+        @keyframes fade-in {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-fade-in {
+            animation: fade-in 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-8 h-8 bg-primary text-white rounded-lg flex items-center justify-center font-bold font-heading text-xl">
+                        P</div>
+                    <span class="text-xl font-bold text-primary font-heading tracking-tight">Project<span
+                            class="text-accent">Sales</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#vande" class="text-slate-600 hover:text-primary font-medium transition">Nỗi Đau</a>
+                    <a href="#giaiphap" class="text-slate-600 hover:text-primary font-medium transition">Giải Pháp</a>
+                    <a href="#bang-gia" class="text-slate-600 hover:text-primary font-medium transition">Học Phí</a>
+                    <a href="#faq" class="text-slate-600 hover:text-primary font-medium transition">FAQ</a>
+                </div>
+                <a href="#bang-gia"
+                    class="bg-accent text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-accentHover transition shadow-lg shadow-accent/30 text-sm">
+                    Đăng Ký Ngay
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 hero-pattern min-h-[90vh] flex items-center">
+        <div class="max-w-5xl mx-auto text-center">
+            <p
+                class="inline-block bg-primaryLight text-primary px-4 py-1.5 rounded-full text-sm font-semibold mb-6 tracking-wide uppercase border border-primary/20">
+                Dành cho Kỹ sư & Sales Xây lắp
+            </p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 mb-8 leading-tight font-heading">
+                KỸ THUẬT GIỎI CHỈ GIÚP BẠN LÀM THUÊ.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-500">SALES DỰ ÁN XUẤT
+                    SẮC</span> GIÚP BẠN ĐỔI ĐỜI.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-600 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Hệ thống <strong>"Consultative Selling" (Bán hàng tư vấn)</strong> độc quyền giúp bạn chốt thành công
+                hợp đồng dự án tiền tỷ đầu tiên trong 90 ngày. Không cần "quan hệ khủng" trước, không cần cắt máu phá
+                giá.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                <a href="#bang-gia"
+                    class="bg-accent text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-accentHover transition shadow-xl shadow-accent/20 flex items-center justify-center gap-2">
+                    SỞ HỮU VŨ KHÍ SALES NGAY
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div class="border-t border-slate-200 pt-8 mt-4">
+                <p class="text-sm text-slate-500 font-medium mb-4 uppercase tracking-wider">Học viên đã áp dụng thành
+                    công tại các dự án</p>
+                <div
+                    class="flex flex-wrap justify-center items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition duration-500">
+                    <!-- Placeholders for logos -->
+                    <div class="text-xl font-bold font-heading text-slate-800">VINHOMES</div>
+                    <div class="text-xl font-bold font-heading text-slate-800">COTECCONS</div>
+                    <div class="text-xl font-bold font-heading text-slate-800">HOA BINH</div>
+                    <div class="text-xl font-bold font-heading text-slate-800">SUN GROUP</div>
+                    <div class="text-xl font-bold font-heading text-slate-800">MASTERISE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Section -->
+    <section id="vande" class="py-20 px-4 sm:px-6 lg:px-8 bg-primary text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading mb-4">Bạn có đang kiệt sức trong cuộc đua dự án
+                    vì...</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                    <div class="text-4xl mb-4">📉</div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Làm nền cho đối thủ</h3>
+                    <p class="text-slate-300">Thức đêm làm báo giá chi tiết, để rồi ngậm đắng nhìn CĐT chọn đơn vị khác
+                        vì "họ có quan hệ tốt hơn".</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                    <div class="text-4xl mb-4">💸</div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Ép giá nghẹt thở</h3>
+                    <p class="text-slate-300">Biên lợi nhuận mỏng như tờ giấy vì bạn không biết cách bảo vệ giá trị sản
+                        phẩm ngoài việc "giảm giá sâu".</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                    <div class="text-4xl mb-4">🚪</div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Bị chặn cửa</h3>
+                    <p class="text-slate-300">Gửi hàng trăm email, gọi nghìn cuộc điện thoại nhưng không bao giờ tiếp
+                        cận được đúng Key Person.</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                    <div class="text-4xl mb-4">🍻</div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Phá hủy sức khỏe</h3>
+                    <p class="text-slate-300">Gồng mình trong những chầu nhậu thâu đêm vì niềm tin lỗi thời: "Bán hàng
+                        xây dựng là phải biết nhậu".</p>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center bg-white/5 p-8 rounded-2xl border border-white/10">
+                <p class="text-2xl font-medium italic text-slate-200">"Sự thật phũ phàng: Chủ đầu tư không mua vật tư.
+                    Họ mua <span class="text-accent font-bold">SỰ YÊN TÂM</span>. Nếu bạn chỉ đến như người chào hàng,
+                    bạn sẽ thất bại trước một Chuyên gia."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mechanism / Solution Section -->
+    <section id="giaiphap" class="py-24 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 max-w-3xl mx-auto">
+                <span class="text-accent font-bold uppercase tracking-wider text-sm">Giải Pháp Đột Phá</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-6 font-heading">Hệ thống 3 Bước "Lật
+                    Ngược Thế Cờ" Đấu Thầu</h2>
+                <p class="text-lg text-slate-600">Được thiết kế riêng cho đặc thù ngành Xây dựng & Cơ điện (MEP), biến
+                    bạn thành Chuyên gia tư vấn (Consultative Seller).</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 relative">
+                <!-- Line connector for desktop -->
+                <div class="hidden md:block absolute top-12 left-[16.66%] right-[16.66%] h-0.5 bg-slate-200 -z-10">
+                </div>
+
+                <div class="relative text-center">
+                    <div
+                        class="w-24 h-24 bg-white border-4 border-primaryLight rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl z-10 text-3xl">
+                        🗺️</div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading text-slate-900">1. Map-out Quyền Lực</h3>
+                    <p class="text-slate-600 leading-relaxed">Vẽ sơ đồ Stakeholders. Tìm ra chính xác ai quyết kỹ thuật,
+                        ai quyết thương mại, và ai là "kẻ phá bĩnh" trong dự án.</p>
+                </div>
+
+                <div class="relative text-center">
+                    <div
+                        class="w-24 h-24 bg-white border-4 border-primaryLight rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl z-10 text-3xl">
+                        🔍</div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading text-slate-900">2. Đọc Vị Nỗi Đau</h3>
+                    <p class="text-slate-600 leading-relaxed">Nhìn vào bản vẽ & Spec, nhận diện ngay điểm yếu của dự án
+                        và cách sản phẩm của bạn giải quyết nó triệt để.</p>
+                </div>
+
+                <div class="relative text-center">
+                    <div
+                        class="w-24 h-24 bg-white border-4 border-primaryLight rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl z-10 text-3xl">
+                        💼</div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading text-slate-900">3. Bán Giải Pháp</h3>
+                    <p class="text-slate-600 leading-relaxed">Đối thoại ngang hàng với Tư vấn thiết kế, điều hướng CĐT
+                        chọn giải pháp của bạn từ trước khi mời thầu chính thức.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-16 font-heading text-slate-900">Học viên nói gì về
+                chương trình?</h2>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 relative">
+                    <div class="text-4xl text-primary/20 absolute top-4 left-4">"</div>
+                    <p class="text-slate-700 italic mb-6 relative z-10 text-lg">"Trước đây em bị khớp lắm khi gặp BQL dự
+                        án. Học xong áp dụng đúng cách Map-out quyền lực, em tiếp cận được đúng GĐ Dự án và vừa chốt
+                        thành công gói thiết bị thông gió 2.5 tỷ tuần trước."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">
+                            NV</div>
+                        <div>
+                            <p class="font-bold text-slate-900">Nguyễn V.</p>
+                            <p class="text-sm text-slate-500">Kỹ sư MEP chuyển sang Sales</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 relative">
+                    <div class="text-4xl text-primary/20 absolute top-4 left-4">"</div>
+                    <p class="text-slate-700 italic mb-6 relative z-10 text-lg">"Bonus Đọc vị bản vẽ cứu rỗi cuộc đời
+                        làm sales tay ngang của tôi. Từ ngày biết cách đọc spec, tôi tư vấn tự tin hẳn, không còn bị kỹ
+                        sư bên nhà thầu bắt bí, tỷ lệ win thầu tăng 40%."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">
+                            TH</div>
+                        <div>
+                            <p class="font-bold text-slate-900">Trần H.</p>
+                            <p class="text-sm text-slate-500">Trưởng nhóm Sales Vật liệu hoàn thiện</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Offer Stack -->
+    <section id="bang-gia" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-primary blur-3xl opacity-50"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-accent blur-3xl opacity-20"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-5xl font-bold font-heading mb-6">Đầu Tư Một Lần. Sở Hữu Kỹ Năng Trọn Đời.
+                </h2>
+                <p class="text-xl text-slate-300 max-w-2xl mx-auto">Chọn lộ trình phù hợp với mục tiêu và ngân sách của
+                    bạn ngay hôm nay.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto items-center">
+
+                <!-- Basic Tier -->
+                <div
+                    class="bg-slate-800 rounded-3xl p-8 sm:p-10 border border-slate-700 hover:border-slate-500 transition duration-300">
+                    <h3 class="text-2xl font-bold mb-2 font-heading">Gói Cơ Bản (Tự Học)</h3>
+                    <p class="text-slate-400 mb-6 min-h-[48px]">Phù hợp cho Fresher/Junior muốn tối ưu chi phí, chủ động
+                        thời gian.</p>
+                    <div class="text-4xl font-bold mb-8 font-heading">1.890.000<span
+                            class="text-lg text-slate-400 font-normal">đ</span></div>
+
+                    <ul class="space-y-4 mb-10 text-slate-300">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>6 Module Video Thực chiến (Học trọn đời)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong class="text-white">Bonus 1:</strong> Bộ Template Vũ Khí Sales Xây dựng</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong class="text-white">Bonus 4:</strong> Bộ thẻ "Bí Kíp Xử Lý 50 Lời Từ
+                                Chối"</span>
+                        </li>
+                        <li class="flex items-start opacity-50">
+                            <svg class="w-6 h-6 text-slate-600 mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="line-through">4 Tuần Zoom Coaching 1-1</span>
+                        </li>
+                        <li class="flex items-start opacity-50">
+                            <svg class="w-6 h-6 text-slate-600 mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="line-through">Bonus 2 & Bonus 3 (Data Dự án)</span>
+                        </li>
+                    </ul>
+                    <button onclick="openPaymentModal('basic', 1890000, 'Gói Cơ Bản')"
+                        class="block w-full py-4 text-center rounded-xl font-bold bg-slate-700 text-white hover:bg-slate-600 transition">Đăng
+                        Ký Gói Cơ Bản</button>
+                </div>
+
+                <!-- Pro Tier -->
+                <div
+                    class="bg-gradient-to-b from-primary to-blue-900 rounded-3xl p-8 sm:p-10 border border-blue-400/30 relative transform md:scale-105 shadow-2xl shadow-blue-900/50">
+                    <div
+                        class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-accent text-white px-6 py-1.5 rounded-full text-sm font-bold uppercase tracking-wider shadow-lg">
+                        Đề Xuất Cao Nhất
+                    </div>
+
+                    <h3 class="text-2xl font-bold mb-2 font-heading text-white">Gói Nâng Cao (Coaching)</h3>
+                    <p class="text-blue-200 mb-6 min-h-[48px]">Ra kết quả thực tế nhanh nhất với chuyên gia đồng hành
+                        phân tích dự án thật.</p>
+                    <div class="text-5xl font-black mb-2 font-heading text-white">3.490.000<span
+                            class="text-xl text-blue-300 font-normal">đ</span></div>
+                    <p class="text-sm text-blue-300 mb-8">Tổng giá trị: <span class="line-through">12.000.000đ</span>
+                        (Tiết kiệm >70%)</p>
+
+                    <ul class="space-y-4 mb-10 text-white font-medium">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-accent mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong class="text-accent">MỌI THỨ</strong> ở Gói Cơ Bản</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-accent mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>4 Tuần Zoom Coaching:</strong> Phân tích trực tiếp dự án thật của bạn</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-accent mr-3 shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>Bonus 2:</strong> Khóa Mini Đọc vị Bản vẽ (2.000.000đ)</span>
+                        </li>
+                        <li class="flex items-start bg-accent/20 p-2 rounded-lg -mx-2">
+                            <svg class="w-6 h-6 text-accent mr-3 shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span><strong>Bonus 3 CỰC HOT:</strong> Data Vàng 50 Dự án đang triển khai kèm Info CĐT
+                                (1.000.000đ)</span>
+                        </li>
+                    </ul>
+                    <button onclick="openPaymentModal('pro', 3490000, 'Gói Nâng Cao')"
+                        class="block w-full py-4 text-center rounded-xl font-bold bg-accent text-white hover:bg-accentHover transition shadow-lg text-lg animate-pulse w-full">
+                        Sở Hữu Trọn Bộ Vũ Khí
+                    </button>
+                    <p class="text-center text-xs text-blue-300 mt-4">* Chỉ còn 5 slot Coaching trong tháng này</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section id="giangvien" class="py-20 px-4 sm:px-6 lg:px-8 bg-white text-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold font-heading mb-6">Giảng viên - Ninh Việt Tú</h2>
+            <p class="text-lg text-slate-600 mb-8">Người có 8 năm đào tạo về bán hàng B2B dự án xây dựng và 17 năm kinh
+                nghiệm quản lý công ty cơ điện.</p>
+            <a href="https://youtu.be/ivSUoLC-pyM?si=Z9UbWUPCwhCcEy9x" target="_blank" rel="noopener noreferrer"
+                class="group block mx-auto max-w-3xl relative rounded-xl overflow-hidden shadow-lg cursor-pointer">
+                <img src="https://img.youtube.com/vi/ivSUoLC-pyM/maxresdefault.jpg"
+                    alt="Giới thiệu giảng viên Ninh Việt Tú" class="w-full object-cover" />
+                <div
+                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors flex items-center justify-center">
+                    <div
+                        class="w-20 h-20 bg-red-600 group-hover:bg-red-500 transition-colors rounded-full flex items-center justify-center shadow-xl">
+                        <svg class="w-9 h-9 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="absolute bottom-4 left-0 right-0 text-center text-white text-sm font-medium opacity-80">
+                    Xem video trên YouTube
+                </div>
+            </a>
+
+
+
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-blue-50 border-b border-blue-100">
+        <div
+            class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-blue-100">
+            <div class="w-24 h-24 shrink-0 bg-primary/10 rounded-full flex items-center justify-center">
+                <span class="text-5xl">🛡️</span>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold text-slate-900 mb-3 font-heading">Bảo Hành Hoàn Tiền "3 Cuộc Hẹn"</h3>
+                <p class="text-slate-600 leading-relaxed">Chúng tôi không bán lý thuyết suông. Nếu học viên Gói Nâng Cao
+                    áp dụng đúng kịch bản trong 30 ngày mà <strong>KHÔNG thiết lập được ít nhất 3 cuộc hẹn</strong> với
+                    Ban Quản lý dự án/Chủ đầu tư/Tổng thầu... Chúng tôi sẽ <strong>HOÀN LẠI 100% HỌC PHÍ</strong> không
+                    hỏi thêm câu nào. Rủi ro của bạn là 0%.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-slate-900 mb-4">Câu Hỏi Thường Gặp</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden group">
+                    <button
+                        class="faq-toggle w-full text-left p-6 font-semibold text-lg flex justify-between items-center bg-slate-50 group-hover:bg-primary/5 transition text-slate-800">
+                        <span>Em học Kinh tế ra, không có nền tảng kỹ thuật thì có học được không?</span>
+                        <span class="faq-icon text-2xl text-primary font-light transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 pt-2 text-slate-600 leading-relaxed bg-slate-50">
+                        Hoàn toàn được. Đó là lý do chúng tôi tặng bạn Bonus #2 (Khóa học đọc bản vẽ cho Sales tay
+                        ngang). Khách hàng cần người giải quyết vấn đề bằng giải pháp, không cần bạn phải tính toán kết
+                        cấu tải trọng (việc đó để đội kỹ thuật công ty bạn lo).
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden group">
+                    <button
+                        class="faq-toggle w-full text-left p-6 font-semibold text-lg flex justify-between items-center bg-slate-50 group-hover:bg-primary/5 transition text-slate-800">
+                        <span>Em là sinh viên mới ra trường, chưa có quan hệ thì có cơ hội không?</span>
+                        <span class="faq-icon text-2xl text-primary font-light transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 pt-2 text-slate-600 leading-relaxed bg-slate-50">
+                        "Quan hệ" không tự nhiên sinh ra. Khóa học này hướng dẫn bạn cách <strong>Tự tạo ra quan
+                            hệ</strong> từ con số 0 bằng cách tiếp cận chuyên nghiệp (Cold outreach) và chứng minh giá
+                        trị bản thân với người có quyền quyết định.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden group">
+                    <button
+                        class="faq-toggle w-full text-left p-6 font-semibold text-lg flex justify-between items-center bg-slate-50 group-hover:bg-primary/5 transition text-slate-800">
+                        <span>Gói Nâng Cao có thực sự cần thiết không?</span>
+                        <span class="faq-icon text-2xl text-primary font-light transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 pt-2 text-slate-600 leading-relaxed bg-slate-50">
+                        Nếu bạn đang theo đuổi một dự án thực tế, Gói Nâng Cao là bắt buộc. Trong Coaching, chúng tôi sẽ
+                        mổ xẻ chính dự án của bạn, chỉ ra lỗ hổng trong báo giá và lên chiến lược giúp bạn. Giá trị một
+                        lời khuyên có thể cứu được hợp đồng hàng tỷ đồng.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden group">
+                    <button
+                        class="faq-toggle w-full text-left p-6 font-semibold text-lg flex justify-between items-center bg-slate-50 group-hover:bg-primary/5 transition text-slate-800">
+                        <span>Mức giá này có cao không?</span>
+                        <span class="faq-icon text-2xl text-primary font-light transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 pt-2 text-slate-600 leading-relaxed bg-slate-50">
+                        3.490.000 VNĐ chỉ tương đương chi phí của MỘT BỮA NHẬU tiếp khách. Nhưng một bữa nhậu không chắc
+                        mang lại hợp đồng, còn kỹ năng bạn học được ở đây sẽ theo bạn cả đời và mang về vô số dự án tiền
+                        tỷ.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-primary text-white text-center border-t-8 border-accent">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold font-heading mb-6">Bạn Chọn Tiếp Tục Trượt Thầu Hay Trở Thành
+                Chuyên Gia?</h2>
+            <p class="text-xl text-blue-200 mb-10">Mọi thành quả lớn đều bắt đầu từ một quyết định dứt khoát. Hãy trang
+                bị vũ khí chốt sales hiện đại nhất ngay hôm nay.</p>
+            <a href="#bang-gia"
+                class="inline-block bg-accent text-white px-10 py-5 rounded-xl text-xl font-bold hover:bg-accentHover transition shadow-xl shadow-accent/20">
+                ĐĂNG KÝ NGAY TRƯỚC KHI HẾT CHỖ
+            </a>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <footer class="bg-slate-900 py-8 text-center text-slate-400 border-t border-slate-800">
+        <p>&copy; 2026 ProjectSales Master. All rights reserved.</p>
+    </footer>
+
+    <!-- FAQ Toggle Script -->
+    <script>
+        document.querySelectorAll('.faq-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('.faq-icon');
+                const isHidden = content.classList.contains('hidden');
+
+                // Optional: Close all others
+                // document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                // document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+                if (isHidden) {
+                    content.classList.remove('hidden');
+                    icon.textContent = '−';
+                    icon.classList.add('rotate-180');
+                } else {
+                    content.classList.add('hidden');
+                    icon.textContent = '+';
+                    icon.classList.remove('rotate-180');
+                }
+            });
+        });
+    </script>
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="fixed inset-0 z-[100] hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl w-full max-w-md overflow-hidden shadow-2xl transition-all relative">
+            <button onclick="closePaymentModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 transition p-2 bg-slate-100 rounded-full hover:bg-slate-200">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            
+            <div id="paymentFormStep" class="p-6 sm:p-8">
+                <div class="text-center mb-6 pt-2">
+                    <h3 class="text-2xl font-bold font-heading text-slate-900">Thông tin đăng ký</h3>
+                    <p class="text-slate-500 mt-2 font-medium" id="selectedPackageName">Đang tải...</p>
+                    <div class="text-2xl font-black text-accent mt-1" id="selectedPackagePrice">0đ</div>
+                </div>
+
+                <form id="paymentForm" class="space-y-4" onsubmit="handlePaymentSubmit(event)">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1.5">Họ và tên *</label>
+                        <input type="text" id="customerName" required placeholder="Nguyễn Văn A" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1.5">Số điện thoại *</label>
+                        <input type="tel" id="customerPhone" required placeholder="09xx xxx xxx" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1.5">Email *</label>
+                        <input type="email" id="customerEmail" required placeholder="email@example.com" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    <button type="submit" class="w-full py-3.5 bg-accent text-white rounded-xl font-bold hover:bg-accentHover transition mt-6 shadow-lg shadow-accent/20 text-lg">
+                        Tiếp tục thanh toán
+                    </button>
+                    <p class="text-xs text-center text-slate-400 mt-4 flex items-center justify-center gap-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        Thông tin của bạn được bảo mật tuyệt đối
+                    </p>
+                </form>
+            </div>
+
+            <div id="qrStep" class="hidden p-6 sm:p-8 text-center">
+                <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold font-heading text-slate-900 mb-2">Thanh toán chuyển khoản</h3>
+                <p class="text-slate-500 mb-6 text-sm">Quét mã QR dưới đây bằng ứng dụng ngân hàng của bạn. Giao dịch sẽ được xác nhận tự động.</p>
+                
+                <div class="bg-white p-2 rounded-2xl border-2 border-slate-100 mb-6 flex justify-center shadow-inner relative">
+                    <img id="qrImage" src="" alt="Mã QR Thanh Toán" class="max-w-[240px] w-full h-auto rounded-xl">
+                </div>
+                
+                <div class="text-left space-y-2.5 text-sm bg-blue-50/50 p-5 rounded-xl text-slate-700 border border-blue-100">
+                    <p class="flex justify-between items-center"><span class="text-slate-500">Ngân hàng:</span> <strong class="font-medium">VietinBank</strong></p>
+                    <p class="flex justify-between items-center"><span class="text-slate-500">Số tài khoản:</span> <strong class="font-medium text-primary text-base">102886431218</strong></p>
+                    <p class="flex justify-between items-center"><span class="text-slate-500">Số tiền:</span> <strong id="qrAmountDisplay" class="font-bold text-accent text-base"></strong></p>
+                    <div class="pt-2 mt-2 border-t border-blue-200/50">
+                        <p class="text-slate-500 mb-1">Nội dung chuyển khoản:</p>
+                        <div class="flex justify-between items-center bg-white border border-blue-200 rounded-lg p-2">
+                            <span class="font-mono font-bold text-primary tracking-wider" id="qrDesDisplay">SEVQR</span>
+                            <span class="text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded font-medium uppercase">Tự động điền</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-6 flex gap-3">
+                    <button onclick="closePaymentModal()" class="flex-1 py-3 bg-slate-100 text-slate-700 rounded-xl font-bold hover:bg-slate-200 transition text-sm">
+                        Đóng
+                    </button>
+                    <button onclick="triggerManualCheck()" id="manualCheckBtn" class="flex-1 py-3 bg-primary text-white rounded-xl font-bold hover:bg-blue-800 transition text-sm shadow-md flex items-center justify-center gap-2">
+                        <span id="manualCheckText">Tôi đã thanh toán</span>
+                        <svg id="manualCheckSpinner" class="w-4 h-4 hidden animate-spin" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 3: SUCCESS & TELEGRAM INVITE -->
+            <div id="successStep" class="hidden p-6 sm:p-8 text-center animate-fade-in">
+                <!-- Celebratory icon with glowing effect -->
+                <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center">
+                    <span class="absolute inset-0 rounded-full bg-green-100 animate-ping opacity-75"></span>
+                    <span class="absolute inset-2 rounded-full bg-green-200 animate-pulse"></span>
+                    <div class="relative w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center shadow-lg shadow-green-500/30">
+                        <svg class="w-10 h-10 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+                </div>
+                
+                <h3 class="text-2xl font-black font-heading text-slate-900 mb-2 tracking-tight">
+                    Thanh Toán Thành Công! 🎉
+                </h3>
+                <p class="text-green-600 font-semibold text-sm mb-4">Giao dịch đã được xác thực tự động</p>
+                
+                <div class="bg-slate-50 border border-slate-100 p-5 rounded-2xl mb-6 text-left space-y-3">
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Chào mừng bạn đến với khóa học <strong>Bậc Thầy Bán Hàng Dự Án Xây Dựng</strong> của Giảng viên <strong>Ninh Việt Tú</strong>.
+                    </p>
+                    <p class="text-xs text-slate-500 leading-relaxed border-t border-slate-200/50 pt-2 flex items-center gap-1.5">
+                        <span>📧</span> Hệ thống đã gửi tài liệu kích hoạt khóa học vào hòm thư của bạn.
+                    </p>
+                </div>
+
+                <!-- Telegram CTA Button -->
+                <a href="https://t.me/+XubiI-9qmsUzNTk9" target="_blank" rel="noopener noreferrer" 
+                   class="relative group overflow-hidden block w-full py-4 bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white rounded-xl font-bold transition shadow-xl shadow-blue-500/30 text-lg transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-3">
+                    <span class="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:animate-shine"></span>
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.11.02-1.89 1.2-5.33 3.52-.5.35-.96.52-1.37.51-.45-.01-1.32-.26-1.97-.47-.8-.26-1.43-.4-1.38-.85.03-.24.37-.48 1.03-.73 4.04-1.76 6.74-2.92 8.1-3.48 3.85-1.6 4.64-1.88 5.17-1.89.11 0 .37.03.54.17.14.12.18.28.2.45-.02.07-.02.16-.02.22z"/>
+                    </svg>
+                    VÀO NHÓM TELEGRAM LỚP HỌC
+                </a>
+                
+                <p class="text-xs text-center text-slate-400 mt-4">
+                    Bắt đầu trao đổi và học tập ngay lập tức cùng giảng viên & các bạn học viên khác.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Logic Script -->
+    <script>
+        // CẤU HÌNH ĐƯỜNG DẪN KIỂM TRA THANH TOÁN TỪ N8N
+        // Khi chạy trên localhost hoặc VPS, hãy thay đổi URL này thành URL Webhook N8N của bạn
+        // Ví dụ: 'https://n8n.yourdomain.com/webhook/check-payment'
+        const N8N_CHECK_PAYMENT_URL = 'http://localhost:5678/webhook/check-payment';
+
+        let currentAmount = 0;
+        let currentPackage = '';
+        let currentOrderId = '';
+        let pollingInterval = null;
+
+        function openPaymentModal(pkgId, amount, pkgName) {
+            currentAmount = amount;
+            currentPackage = pkgId;
+            
+            // Xóa interval cũ nếu có
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+
+            document.getElementById('selectedPackageName').textContent = pkgName;
+            document.getElementById('selectedPackagePrice').textContent = new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(amount);
+            
+            // Reset các bước về ban đầu
+            document.getElementById('paymentFormStep').classList.remove('hidden');
+            document.getElementById('qrStep').classList.add('hidden');
+            document.getElementById('successStep').classList.add('hidden');
+            
+            document.getElementById('paymentModal').classList.remove('hidden');
+        }
+
+        function closePaymentModal() {
+            // Xóa polling interval khi đóng modal
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+            document.getElementById('paymentModal').classList.add('hidden');
+            document.getElementById('paymentForm').reset();
+        }
+
+        function handlePaymentSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('customerName').value;
+            const phone = document.getElementById('customerPhone').value;
+            const email = document.getElementById('customerEmail').value;
+            
+            // Format amount display for QR step
+            document.getElementById('qrAmountDisplay').textContent = new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(currentAmount);
+            
+            // Generate QR URL
+            const des = `SEVQR ${phone}`; 
+            currentOrderId = des;
+            document.getElementById('qrDesDisplay').textContent = des;
+            
+            const qrUrl = `https://qr.sepay.vn/img?acc=102886431218&bank=VietinBank&amount=${currentAmount}&des=${encodeURIComponent(des)}&template=compact`;
+            document.getElementById('qrImage').src = qrUrl;
+
+            // Submit data to Google Sheets Webhook
+            const scriptURL = 'https://script.google.com/macros/s/AKfycbwY8AiPpIhi-dluJoC6tcF1sscps2XuhMybRWkxtu9e9-7h96Y51W-Kj5cJI0c2lqB-/exec';
+            
+            const formData = new FormData();
+            formData.append('name', name);
+            formData.append('phone', phone);
+            formData.append('email', email);
+            formData.append('orderId', des); 
+            formData.append('paymentStatus', 'UNPAID');
+
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                body: formData
+            })
+            .then(() => console.log('Đã gửi dữ liệu thành công (no-cors mode)'))
+            .catch(error => console.error('Lỗi khi gửi dữ liệu:', error));
+            
+            // Switch steps
+            document.getElementById('paymentFormStep').classList.add('hidden');
+            document.getElementById('qrStep').classList.remove('hidden');
+
+            // Bắt đầu Polling tự động kiểm tra thanh toán
+            startPaymentPolling(des);
+        }
+
+        // Bắt đầu kiểm tra trạng thái thanh toán tự động
+        function startPaymentPolling(orderId) {
+            if (pollingInterval) clearInterval(pollingInterval);
+            
+            pollingInterval = setInterval(() => {
+                checkPaymentStatus(orderId);
+            }, 3000); // Kiểm tra mỗi 3 giây
+        }
+
+        // Gọi API N8N để kiểm tra trạng thái của mã đơn hàng
+        function checkPaymentStatus(orderId, isManual = false) {
+            const url = `${N8N_CHECK_PAYMENT_URL}?orderId=${encodeURIComponent(orderId)}`;
+            
+            fetch(url)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Không thể kết nối đến N8N Webhook');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    if (data && data.status === 'PAID') {
+                        showSuccessStep();
+                    } else if (isManual) {
+                        alert('Hệ thống chưa ghi nhận được thanh toán của bạn. Vui lòng chuyển khoản đúng nội dung và số tiền, sau đó đợi trong giây lát hoặc nhấn lại nút này.');
+                    }
+                })
+                .catch(error => {
+                    console.warn('Lỗi kết nối kiểm tra thanh toán:', error);
+                    // Nếu là manual check, báo lỗi thân thiện để người dùng không hoang mang
+                    if (isManual) {
+                        alert('Đang kết nối hệ thống xác thực tự động. Nếu bạn đã chuyển khoản thành công, xin vui lòng chờ 1-2 phút hoặc liên hệ Hotline để được kích hoạt ngay!');
+                    }
+                });
+        }
+
+        // Chuyển sang màn hình chúc mừng thành công & nút Telegram
+        function showSuccessStep() {
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+            
+            // Hide QR Step
+            document.getElementById('qrStep').classList.add('hidden');
+            
+            // Show Success Step
+            const successStep = document.getElementById('successStep');
+            successStep.classList.remove('hidden');
+            successStep.classList.add('flex', 'flex-col', 'items-center');
+        }
+
+        // Nút kiểm tra thủ công
+        function triggerManualCheck() {
+            const btn = document.getElementById('manualCheckBtn');
+            const text = document.getElementById('manualCheckText');
+            const spinner = document.getElementById('manualCheckSpinner');
+
+            // Hiển thị hiệu ứng loading
+            btn.disabled = true;
+            text.textContent = 'Đang kiểm tra...';
+            spinner.classList.remove('hidden');
+
+            setTimeout(() => {
+                checkPaymentStatus(currentOrderId, true);
+                
+                // Khôi phục trạng thái nút sau khi kiểm tra xong
+                btn.disabled = false;
+                text.textContent = 'Tôi đã thanh toán';
+                spinner.classList.add('hidden');
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>
